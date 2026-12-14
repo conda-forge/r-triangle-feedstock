@@ -3,7 +3,7 @@
 
 package:
   name: r-triangle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bb353e494e9ffb3d29383fe100fbfec911032ebb817359c3bace29381273be2c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
